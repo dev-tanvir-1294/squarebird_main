@@ -1,0 +1,794 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+* h1 {
+  font-size: 4.06rem;
+  line-height: 4.1rem;
+  font-weight: 600;
+}
+* h2 {
+  font-size: 3.125rem;
+  line-height: 3.75rem;
+}
+* h3 {
+  font-size: 1.75rem;
+  line-height: 2.18rem;
+  font-weight: 400;
+}
+* h4 {
+  font-size: 1.125rem;
+  line-height: 1.875rem;
+}
+* h5 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav .container .layer {
+  display: flex;
+  width: 200px;
+  height: 100px;
+}
+nav .container .hamburger i {
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.hero {
+  background: url("https://www.squarebird.co.uk/wp-content/uploads/2022/04/Background.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: -100px;
+  height: 100vh;
+  padding-top: 300px;
+}
+.hero h1 {
+  color: #fff;
+  text-align: center;
+}
+.hero h1 span {
+  font-style: italic;
+}
+.hero .playbutton {
+  margin-top: 30vh;
+  padding-bottom: 20vh;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+.hero .playbutton a {
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  color: #fff;
+}
+.hero .playbutton a i {
+  margin-left: 20px;
+  border: 1px solid #fff;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.herobelow {
+  padding: 80px 0;
+}
+.herobelow .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+}
+@media (max-width: 450px) {
+  .herobelow .container {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+.herobelow .container .lefthero {
+  width: 65%;
+}
+@media (max-width: 480px) {
+  .herobelow .container .lefthero {
+    width: 100%;
+  }
+}
+.herobelow .container .lefthero h3 {
+  font-size: 1.9rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+.herobelow .container .righthero a {
+  font-size: 14px;
+  text-decoration: none;
+}
+.herobelow .container .righthero a i {
+  border: 1px solid #1D1D40;
+  padding: 8px;
+  margin-left: 24px;
+  border-radius: 5px;
+}
+
+@media (max-width: 450px) {
+  #service .service {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#service .service .servicebox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: start;
+}
+@media (max-width: 450px) {
+  #service .service .servicebox {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#service .service .servicebox .leftservice {
+  width: 50%;
+  padding-top: 45px;
+}
+@media (max-width: 450px) {
+  #service .service .servicebox .leftservice {
+    width: 100%;
+  }
+}
+#service .service .servicebox .leftservice h1 {
+  font-size: 64px;
+  color: #1082ff;
+  font-weight: 400;
+}
+#service .service .servicebox .rightservice {
+  width: 50%;
+}
+@media (max-width: 450px) {
+  #service .service .servicebox .rightservice {
+    width: 100%;
+  }
+}
+#service .service .servicebox .rightservice .servicedetails {
+  padding: 30px 0 0;
+}
+#service .service .servicebox .rightservice .servicedetails p {
+  font-size: 24px;
+  color: #1d1d40;
+  line-height: 1.4;
+  font-weight: 300;
+}
+#service .service .servicebox .rightservice .servicedetails ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: start;
+  justify-content: start;
+  list-style: none;
+}
+#service .service .servicebox .rightservice .servicedetails ul li {
+  padding: 20px 0;
+  font-weight: 600;
+  font-size: 14px;
+  text-wrap: nowrap;
+}
+#service .service .servicebox .rightservice .servicedetails ul li:after {
+  content: "/";
+  margin: 0 5px;
+}
+
+@media (max-width: 450px) {
+  #work {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#work .work {
+  padding-bottom: 60px;
+}
+#work .work h1 {
+  font-size: 34px;
+  color: #1D1D40;
+  margin-bottom: 16px;
+}
+#work .work p {
+  font-size: 16px;
+}
+#work .work p span {
+  color: #1082ff;
+}
+
+.scrollpage .allpage {
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  width: 350vw;
+  height: 100vh;
+}
+.scrollpage .allpage .page1 {
+  width: 150vw;
+  height: 100vh;
+  background: url("https://www.squarebird.co.uk/wp-content/uploads/2021/12/cs-thatchers-pr1.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.scrollpage .allpage .page1 .page1content {
+  width: 60%;
+  padding: 30vh 20vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+}
+@media (max-width: 450px) {
+  .scrollpage .allpage .page1 .page1content {
+    width: 100%;
+  }
+}
+.scrollpage .allpage .page1 .page1content h2 {
+  color: #fff;
+  margin: 16px 0 41px;
+}
+.scrollpage .allpage .page1 .page1content p {
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.87rem;
+}
+.scrollpage .allpage .page1 .page1content i {
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+}
+.scrollpage .allpage .page2 {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://www.squarebird.co.uk/wp-content/uploads/2024/10/Desktop-Header-3.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.scrollpage .allpage .page2 .page2content {
+  width: 50%;
+  padding: 30vh 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.scrollpage .allpage .page2 .page2content img {
+  height: 110px;
+  width: 100px;
+}
+@media (max-width: 450px) {
+  .scrollpage .allpage .page2 .page2content {
+    width: 100%;
+  }
+}
+.scrollpage .allpage .page2 .page2content h2 {
+  color: #fff;
+  margin: 16px 0 41px;
+}
+.scrollpage .allpage .page2 .page2content p {
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.87rem;
+}
+.scrollpage .allpage .page2 .page2content i {
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+}
+.scrollpage .allpage .page3 {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://www.squarebird.co.uk/wp-content/uploads/2024/06/Brandon-Trust_Desktop-Header-scaled.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.scrollpage .allpage .page3 .page3content {
+  width: 50%;
+  padding: 30vh 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.scrollpage .allpage .page3 .page3content img {
+  height: 110px;
+  width: 100px;
+}
+@media (max-width: 450px) {
+  .scrollpage .allpage .page3 .page3content {
+    width: 100%;
+  }
+}
+.scrollpage .allpage .page3 .page3content h2 {
+  color: #fff;
+  margin: 16px 0 41px;
+}
+.scrollpage .allpage .page3 .page3content p {
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.87rem;
+}
+.scrollpage .allpage .page3 .page3content i {
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+}
+.scrollpage .allpage .page4 {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://www.squarebird.co.uk/wp-content/uploads/2023/09/Desktop-Header.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.scrollpage .allpage .page4 .page4content {
+  width: 60%;
+  padding: 30vh 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.scrollpage .allpage .page4 .page4content img {
+  height: 110px;
+  width: 100px;
+}
+@media (max-width: 450px) {
+  .scrollpage .allpage .page4 .page4content {
+    width: 100%;
+  }
+}
+.scrollpage .allpage .page4 .page4content h2 {
+  color: #fff;
+  margin: 16px 0 41px;
+}
+.scrollpage .allpage .page4 .page4content p {
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.87rem;
+}
+.scrollpage .allpage .page4 .page4content i {
+  border: 1px solid #fff;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+}
+
+#agency {
+  background-color: #1D1D40;
+  padding: 148px 0;
+  color: #fff;
+}
+#agency .agency {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  align-items: start;
+}
+@media (max-width: 450px) {
+  #agency .agency {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#agency .agency .leftagency {
+  width: 40%;
+}
+@media (max-width: 450px) {
+  #agency .agency .leftagency {
+    width: 100%;
+  }
+}
+#agency .agency .leftagency img {
+  width: 100%;
+}
+#agency .agency .rightagency {
+  width: 55%;
+}
+@media (max-width: 450px) {
+  #agency .agency .rightagency {
+    width: 100%;
+  }
+}
+#agency .agency .rightagency h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+#agency .agency .rightagency h2 span {
+  font-style: italic;
+}
+#agency .agency .rightagency p {
+  font-size: 16px;
+  line-height: 1.87rem;
+  margin-bottom: 16px;
+}
+#agency .agency .rightagency p span {
+  color: #5878f9;
+}
+#agency .agency .rightagency .buttonbox a {
+  text-decoration: none;
+  color: #1D1D40;
+}
+#agency .agency .rightagency .buttonbox .firstbutton {
+  background-color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+#agency .agency .rightagency .buttonbox .firstbutton i {
+  margin-left: 10px;
+}
+#agency .agency .rightagency .buttonbox .secondbutton {
+  color: #fff;
+  margin-left: 20px;
+}
+#agency .agency .rightagency .buttonbox .secondbutton i {
+  border: 1px solid #fff;
+  padding: 10px;
+  margin-left: 8px;
+  border-radius: 5px;
+}
+
+#team {
+  padding: 148px 0 0;
+}
+#team .team {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  align-items: start;
+}
+@media (max-width: 450px) {
+  #team .team {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#team .team .orangepic {
+  position: absolute;
+  top: -35%;
+  left: 70%;
+  width: 40%;
+  height: 50%;
+}
+#team .team .leftteam {
+  width: 48%;
+}
+@media (max-width: 450px) {
+  #team .team .leftteam {
+    width: 100%;
+  }
+}
+#team .team .leftteam img {
+  width: 100%;
+}
+#team .team .leftteam .teamtext h3 {
+  font-size: 28.8px;
+  margin: 32px 0 24px;
+  line-height: 2.87rem;
+}
+#team .team .leftteam .teamtext .buttonbox a {
+  text-decoration: none;
+}
+#team .team .leftteam .teamtext .buttonbox .buttonfirst {
+  color: #fff;
+  background-color: #1D1D40;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+#team .team .leftteam .teamtext .buttonbox .buttonfirst i {
+  margin-left: 10px;
+}
+#team .team .leftteam .teamtext .buttonbox .buttonsecond {
+  margin-left: 20px;
+}
+#team .team .leftteam .teamtext .buttonbox .buttonsecond i {
+  margin-left: 10px;
+  padding: 10px;
+  border: 1px solid #1D1D40;
+  border-radius: 5px;
+}
+#team .team .rightteam {
+  width: 45%;
+  z-index: 1;
+}
+@media (max-width: 450px) {
+  #team .team .rightteam {
+    width: 100%;
+  }
+}
+#team .team .rightteam img {
+  height: auto;
+  width: 90%;
+}
+@media (max-width: 450px) {
+  #team .team .rightteam img {
+    width: 100%;
+  }
+}
+#team .team .rightteam .secondpic {
+  width: 60%;
+  margin-top: 20px;
+}
+@media (max-width: 450px) {
+  #team .team .rightteam .secondpic {
+    width: 100%;
+  }
+}
+
+#client {
+  padding: 148px 0 0;
+}
+#client .client {
+  position: relative;
+}
+#client .client .clientheader {
+  text-align: center;
+  margin: 0 0 32px;
+}
+#client .client .clientheader h3 {
+  font-size: 25px;
+}
+#client .client .clientheader h3 span {
+  font-style: italic;
+}
+#client .client .clientheader img {
+  position: absolute;
+  top: 50%;
+  left: -40%;
+  width: 50%;
+  height: 100%;
+}
+#client .client .clientbox {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 450px) {
+  #client .client .clientbox {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+#client .client .clientbox img {
+  height: 40px;
+  width: 85px;
+  margin: 0 14px;
+}
+
+#testimonial {
+  padding: 12.2vmax 0;
+}
+#testimonial .testimonial {
+  text-align: center;
+  padding: 0 100px;
+}
+@media (max-width: 480px) {
+  #testimonial .testimonial {
+    padding: 0 15px;
+  }
+}
+#testimonial .testimonial h3 {
+  padding-bottom: 34px;
+  font-weight: 600;
+  color: #1D1D40;
+}
+#testimonial .testimonial p {
+  color: #5858db;
+  font-size: 14px;
+  font-weight: 600;
+}
+#testimonial .testimonial .star {
+  padding-top: 20px;
+}
+#testimonial .testimonial .star i {
+  color: #fcb900;
+  height: 24px;
+  width: 24px;
+}
+#testimonial .testimonial .bottomtesttext {
+  color: #a5a5b3;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+#testimonial .testimonial .testbutton a {
+  text-decoration: none;
+}
+#testimonial .testimonial .testbutton a i {
+  margin-left: 10px;
+  border: 1px solid #1D1D40;
+  padding: 7px;
+  border-radius: 5px;
+}
+
+#why {
+  padding-top: 145px;
+  background-color: #1D1D40;
+  color: #fff;
+}
+#why .why .whyheader h2 {
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+}
+#why .why .whyheader p {
+  font-size: 16px;
+}
+#why .why .whyheader p span {
+  color: #0F83FF;
+}
+#why .why .questionbox {
+  padding: 32px 40px 32px 0px;
+}
+#why .why .questionbox .question i {
+  padding: 8px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+}
+#why .why .questionbox .question span {
+  font-size: 28px;
+  margin-left: 20px;
+}
+#why .why .questionbox .answer p {
+  font-size: 16px;
+  font-weight: 400;
+  padding: 20px 60px;
+}
+
+#blog {
+  background-color: #1D1D40;
+  color: #fff;
+  padding: 10rem 0;
+}
+#blog .blog .bloghead {
+  border-top: 1px solid gray;
+}
+#blog .blog .bloghead h2 {
+  margin-top: 20px;
+  font-size: 50px;
+  margin-bottom: 41px;
+}
+#blog .blog .blogcontent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 450px) {
+  #blog .blog .blogcontent {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#blog .blog .blogcontent .blogbox img {
+  height: auto;
+  width: 100%;
+}
+#blog .blog .blogcontent .blogbox h3 {
+  margin: 35px 0 16px;
+  font-size: 24px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+#blog .blog .blogcontent .blogbox a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+#blog .blog .blogcontent .blogbox a i {
+  margin-left: 10px;
+}
+
+#consultation {
+  padding: 60px 0;
+  background-image: linear-gradient(to right, #0F83FF, #58C9F9);
+  color: #fff;
+}
+#consultation .consultation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  align-items: start;
+}
+@media (max-width: 450px) {
+  #consultation .consultation {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#consultation .consultation h3 {
+  font-size: 40px;
+  font-weight: 500;
+}
+#consultation .consultation h3 span {
+  font-style: italic;
+}
+#consultation .consultation a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+#consultation .consultation a i {
+  border: 1px solid #fff;
+  padding: 7px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+#partner {
+  padding-top: 50px;
+  padding-bottom: 117px;
+}
+#partner .partner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 450px) {
+  #partner .partner {
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 30px;
+  }
+}
+#partner .partner img {
+  width: 100px;
+  height: auto;
+}
+
+#footer {
+  padding: 40px 0;
+  background-color: #1D1D40;
+  color: #fff;
+}
+#footer .footer {
+  text-align: center;
+}
+#footer .footer p {
+  font-weight: 600;
+}/*# sourceMappingURL=style.css.map */

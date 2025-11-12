@@ -1,0 +1,977 @@
+
+@import"./var";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+
+
+    h1{
+        font-size: 4.06rem;
+        line-height: 4.1rem;
+        font-weight: 600;
+    }
+
+    h2{
+        font-size: 3.125rem;
+        line-height: 3.75rem;
+    }
+
+    h3{
+        font-size: 1.75rem;
+        line-height: 2.18rem;
+        font-weight: 400;
+    }
+    h4{
+        font-size: 1.125rem;
+        line-height: 1.875rem;
+    }
+
+    h5{
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+nav{
+
+    .container{
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+    .layer{
+        display: flex;
+        width: 200px;
+        height: 100px;
+    }
+
+    .hamburger{
+
+        i{
+            color: #fff;
+            border: 1px solid #fff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    }
+    }
+
+    
+}
+
+
+.hero{
+
+    background: url("https://www.squarebird.co.uk/wp-content/uploads/2022/04/Background.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -100px;
+
+    height: 100vh;
+
+    padding-top: 300px ;
+
+    h1{
+        color: #fff;
+        text-align: center;
+
+        span{
+            font-style: italic;
+        }
+    }
+
+    .playbutton{
+
+        margin-top: 30vh;
+        padding-bottom: 20vh;
+        
+        display: flex;
+        align-items: end;
+        justify-content: center;
+        a{
+            text-align: center;
+            text-decoration: none;
+            font-size: 14px;
+            color: #fff;
+
+            i{
+                margin-left: 20px;
+                border: 1px solid #fff;
+                padding: 8px;
+                border-radius: 5px;
+            }
+        }
+    }
+
+}
+
+
+.herobelow{
+
+    padding: 80px 0;
+
+    .container{
+
+        @include display();
+        justify-content: space-between;
+
+        @include mobileView();
+
+        .lefthero{
+            width: 65%;
+
+            @media (max-width:480px) {
+
+                width: 100%;
+                
+            }
+
+            h3{
+                font-size: 1.9rem;
+                line-height: 1.6;
+                font-weight: 500;
+            }
+        }
+
+        .righthero{
+
+
+            a{
+                font-size: 14px;
+                text-decoration: none;
+
+                i{
+                    border: 1px solid #1D1D40;
+                    padding: 8px;
+                    margin-left: 24px;
+                    border-radius: 5px;
+                }
+            }
+        }
+
+
+    }
+}
+
+
+#service{
+
+    .service{
+
+        @include mobileView();
+
+       .servicebox{
+        @include display();
+        align-items: start;
+
+        @include mobileView();
+
+        .leftservice{
+            width: 50%;
+            padding-top: 45px;
+
+            @include fullView();
+
+            h1{
+                font-size: 64px;
+                color: #1082ff;
+                font-weight: 400;
+            }
+        }
+
+        .rightservice{
+            width: 50%;
+
+            @include fullView();
+
+            .servicedetails{
+
+
+                padding: 30px 0 0;
+
+                p{
+                 font-size: 24px;
+                 color: #1d1d40;
+                 line-height: 1.4;
+                 font-weight: 300;
+                }
+
+                ul{
+                    @include display();
+                    align-items: start;
+                    justify-content: start;
+                    list-style: none;
+                    
+
+                    li{
+                        padding: 20px 0;
+                        font-weight: 600;
+                        font-size: 14px;
+                        text-wrap: nowrap;
+                        
+                        
+                    }
+
+                    li:after{
+                        content: "/";
+                        margin: 0 5px;
+                        
+                    }
+                }
+
+            }
+        }
+
+       }
+
+    }
+
+}
+
+#work{
+
+    @include mobileView();
+
+    .work{
+        padding-bottom: 60px;
+
+        h1{
+            font-size: 34px;
+            color: #1D1D40;
+            margin-bottom: 16px;
+        }
+
+        p{
+            font-size: 16px;
+
+            span{
+                color: #1082ff;
+            }
+
+        }
+
+    }
+
+}
+
+
+.scrollpage{
+
+    
+
+
+    .allpage{
+
+
+        display: flex;
+    align-items: start;
+    justify-content: start;
+
+    
+    width: 350vw;
+    height: 100vh;
+
+        .page1{
+        
+            width: 150vw;
+            height: 100vh;
+            
+            background: url("https://www.squarebird.co.uk/wp-content/uploads/2021/12/cs-thatchers-pr1.jpg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+            .page1content{
+    
+                width: 60%;
+    
+                @include fullView();
+                padding: 30vh 20vw;
+    
+    
+                @include display();
+                flex-direction: column;
+                align-items: start;
+    
+                gap: 30px;
+    
+    
+                h2{
+                    color: #fff;
+                    margin: 16px 0 41px;
+                }
+    
+                p{
+                    font-size: 16px;
+                    color: #fff;
+                    line-height: 1.87rem;
+                }
+    
+                i{
+                    border: 1px solid #fff;
+                    border-radius: 5px;
+                    padding: 10px;
+                    color: #fff;
+                }
+            }
+        }
+        .page2{
+    
+    
+            width: 100vw;
+            height: 100vh;
+    
+            background: url("https://www.squarebird.co.uk/wp-content/uploads/2024/10/Desktop-Header-3.jpg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+            .page2content{
+    
+                img{
+                    height: 110px;
+                    width: 100px;
+                }
+    
+                width: 50%;
+                @include fullView();
+                padding: 30vh 50px;
+    
+                @include display();
+                flex-direction: column;
+                align-items: start;
+    
+                gap: 20px;
+    
+    
+                h2{
+                    color: #fff;
+                    margin: 16px 0 41px;
+                }
+    
+                p{
+                    font-size: 16px;
+                    color: #fff;
+                    line-height: 1.87rem;
+                }
+    
+                i{
+                    border: 1px solid #fff;
+                    border-radius: 5px;
+                    padding: 10px;
+                    color: #fff;
+                }
+            }
+        }
+        .page3{
+    
+    
+            width: 100vw;
+            height: 100vh;
+    
+    
+            background: url("https://www.squarebird.co.uk/wp-content/uploads/2024/06/Brandon-Trust_Desktop-Header-scaled.jpg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+            .page3content{
+    
+                img{
+                    height: 110px;
+                    width: 100px;
+                }
+    
+                width: 50%;
+                @include fullView();
+                padding: 30vh 50px;
+    
+                @include display();
+                flex-direction: column;
+                align-items: start;
+    
+                gap: 20px;
+    
+    
+                h2{
+                    color: #fff;
+                    margin: 16px 0 41px;
+                }
+    
+                p{
+                    font-size: 16px;
+                    color: #fff;
+                    line-height: 1.87rem;
+                }
+    
+                i{
+                    border: 1px solid #fff;
+                    border-radius: 5px;
+                    padding: 10px;
+                    color: #fff;
+                }
+            }
+        }
+        .page4{
+    
+    
+            width: 100vw;
+            height: 100vh;
+    
+    
+            background: url("https://www.squarebird.co.uk/wp-content/uploads/2023/09/Desktop-Header.jpg");
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+    
+            .page4content{
+    
+                img{
+                    height: 110px;
+                    width: 100px;
+                }
+    
+                width: 60%;
+    
+                @include fullView();
+                padding: 30vh 50px;
+    
+                @include display();
+                flex-direction: column;
+                align-items: start;
+    
+                gap: 20px;
+    
+    
+                h2{
+                    color: #fff;
+                    margin: 16px 0 41px;
+                }
+    
+                p{
+                    font-size: 16px;
+                    color: #fff;
+                    line-height: 1.87rem;
+                }
+    
+                i{
+                    border: 1px solid #fff;
+                    border-radius: 5px;
+                    padding: 10px;
+                    color: #fff;
+                }
+            }
+        }
+    }
+   
+
+    
+
+}
+
+
+#agency{
+
+    // margin-top: 180px;
+
+    background-color: #1D1D40;
+    padding: 148px 0;
+    color: #fff;
+
+    .agency{
+
+        @include display();
+        justify-content: space-between;
+        align-items: start;
+
+        @include mobileView();
+
+        .leftagency{
+            width: 40%;
+
+            @include fullView();
+
+            img{
+                width: 100%;
+            }
+        }
+
+        .rightagency{
+            width: 55%;
+
+            @include fullView();
+
+            h2{
+                font-size: 50px;
+                margin-bottom: 40px;
+
+                span{
+                    font-style: italic;
+                }
+            }
+
+            p{
+                font-size: 16px;
+                line-height: 1.87rem;
+                margin-bottom: 16px;
+
+                span{
+                    color: #5878f9;
+                }
+            }
+            
+
+            .buttonbox{
+                a{
+                    text-decoration: none;
+                    color: #1D1D40;
+                }
+
+                .firstbutton{
+                    background-color: #fff;
+                    padding: 10px 20px;
+                    border-radius: 10px;
+
+                    i{
+                        margin-left: 10px ;
+                    }
+                }
+
+                .secondbutton{
+                    color: #fff;
+                    margin-left: 20px;
+
+                    i{
+                        border: 1px solid #fff;
+                        padding: 10px;
+                        margin-left: 8px;
+                        border-radius: 5px;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+
+#team{
+
+    padding: 148px 0 0;
+
+    .team{
+
+        position: relative;
+
+
+
+
+        @include display();
+
+        @include mobileView();
+        justify-content: space-between;
+        align-items: start;
+
+
+        .orangepic{
+            position: absolute;
+            top: -35%;
+            left: 70%;
+            width: 40%;
+            height: 50%;
+
+        }
+
+        .leftteam{
+            width: 48%;
+
+            @include fullView();
+            img{
+                width: 100%;
+            }
+            .teamtext{
+
+                h3{
+
+                    font-size: 28.8px;
+                    margin: 32px 0 24px;
+                    line-height: 2.87rem;
+
+                }
+
+                .buttonbox{
+
+                    a{
+                        text-decoration: none;
+                    }
+
+                    .buttonfirst{
+
+                        color: #fff;
+                        background-color: #1D1D40;
+                        padding: 10px 20px;
+                        border-radius: 5px;
+
+                        i{
+                            margin-left: 10px;
+                        }
+                        
+                    }
+
+                    .buttonsecond{
+
+                        margin-left: 20px;
+
+                        i{
+                            margin-left: 10px;
+                            padding: 10px;
+                            border: 1px solid #1D1D40;
+                            border-radius: 5px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .rightteam{
+            width: 45%;
+
+            z-index: 1;
+
+            @include fullView();
+            img{
+                height: auto;
+                width: 90%;
+                @include fullView();
+            }
+
+            .secondpic{
+                width: 60%;
+                @include fullView();
+                margin-top: 20px;
+            }
+        }
+    }
+}
+
+
+#client{
+
+    padding: 148px 0 0;
+
+    .client{
+
+        position: relative;
+
+        .clientheader{
+            text-align: center;
+            margin: 0 0 32px;
+
+            h3{
+                font-size: 25px;
+                span{
+                    font-style: italic;
+                }
+            }
+
+            img{
+                position: absolute;
+                top: 50%;
+                left: -40%;
+                width: 50%;
+                height: 100%;
+            }
+
+            
+        }
+
+        
+
+
+        .clientbox{
+
+
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+
+            @media (max-width:450px) {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+
+            gap: 20px;
+
+            img{
+                height: 40px;
+                width: 85px;
+                margin: 0 14px;
+            }
+        }
+    }
+}
+
+
+#testimonial{
+    padding: 12.2vmax 0;
+
+    .testimonial{
+        text-align: center;
+        padding: 0 100px ;
+
+        @media (max-width:480px) {
+            padding: 0 15px;
+        }
+
+
+
+        h3{
+            padding-bottom: 34px;
+            font-weight: 600;
+            color: #1D1D40;
+        }
+
+        p{
+            color: #5858db;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .star{
+            padding-top: 20px;
+
+            i{
+                color: #fcb900;
+                height: 24px;
+                width: 24px;
+            }
+        }
+
+        .bottomtesttext{
+            color: #a5a5b3;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .testbutton{
+
+            a{
+                text-decoration: none;
+
+                i{
+                    margin-left: 10px;
+                    border: 1px solid #1D1D40;
+                    padding: 7px;
+                    border-radius: 5px;
+                }
+            }
+
+        }
+    }
+}
+
+#why{
+    padding-top: 145px;
+    background-color: #1D1D40;
+    color: #fff;
+
+    .why{
+
+        .whyheader{
+            h2{
+                font-size: 2.8rem;
+                margin-bottom: 8px;
+
+            }
+
+            p{
+                font-size: 16px;
+
+                span{
+                    color: #0F83FF;
+                }
+            }
+
+
+            
+        }
+
+        .questionbox{
+            padding: 32px 40px 32px 0px;
+
+            .question{
+
+                i{
+                    padding: 8px;
+                    border: 1px solid #fff;
+                    border-radius: 5px;
+                }
+
+                span{
+                    font-size: 28px;
+                    margin-left: 20px;
+                }
+            }
+
+            .answer{
+
+                p{
+                    font-size: 16px;
+                    font-weight: 400;
+                    padding: 20px 60px;
+                }
+            }
+        }
+
+    }
+
+}
+
+
+#blog{
+
+    background-color: #1D1D40;
+    color: #fff;
+    padding: 10rem 0;
+
+    .blog{
+
+        .bloghead{
+
+            border-top: 1px solid gray;
+            
+            
+            h2{
+                margin-top: 20px;
+                font-size: 50px;
+                margin-bottom: 41px;
+            }
+        }
+
+        .blogcontent{
+
+            @include display(); 
+
+            @include mobileView();
+            gap: 20px;
+
+            .blogbox{
+
+                img{
+                    height: auto;
+                    width: 100%;
+                }
+
+                h3{
+                    margin: 35px 0 16px;
+                    font-size: 24px;
+                    line-height: 1.5;
+                    font-weight: 600;
+                }
+
+                a{
+                    color: #fff;
+                    text-decoration: none;
+                    font-size: 14px;
+
+                    i{
+                        margin-left: 10px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+#consultation{
+
+    padding: 60px 0;
+    
+    background-image: linear-gradient(to right ,#0F83FF, #58C9F9);
+    color: #fff;
+
+
+    .consultation{
+
+        @include display();
+        justify-content: space-between;
+
+        @include mobileView();
+        align-items: start;
+
+
+        h3{
+            font-size: 40px;
+            font-weight: 500;
+
+            span{
+                font-style: italic;
+            }
+        }
+
+        a{
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+
+            i{
+                border: 1px solid #fff;
+                padding: 7px;
+                border-radius: 5px;
+                margin-left: 10px;
+            }
+        }
+
+
+    }
+
+}
+
+#partner{
+
+    padding-top: 50px;
+    padding-bottom: 117px;
+
+    .partner{
+
+        display: flex;
+        justify-content: space-between;
+
+        @include mobileView();
+        align-items: center;
+
+        img{
+            width: 100px;
+            height: auto;
+        }
+    }
+}
+
+#footer{
+    padding: 40px 0;
+    background-color: #1D1D40;
+    color: #fff;
+
+    .footer{
+        text-align: center;
+
+        p{
+            font-weight: 600;
+        }
+    }
+}

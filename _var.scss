@@ -1,0 +1,24 @@
+@mixin display(){
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@mixin mobileView(){
+
+    @media (max-width:450px) {
+
+        flex-direction: column;
+        padding: 0 15px;
+        gap: 30px;
+        
+    }
+
+}
+
+@mixin fullView(){
+    @media (max-width:450px) {
+        width: 100%;
+    }
+}
